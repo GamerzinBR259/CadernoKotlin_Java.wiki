@@ -7,8 +7,12 @@ Começamos entrando em algum site que possa utilizar Kotlin, como o Replit, que 
 
 ***
 
-### Segundo Passo - Criando as tags em Kotlin
+### Segundo Passo - Criando a estrutura em Kotlin
 
 Após criar o arquivo e ter entrado nele pelo site, ele já terá como base o principal comando Kotlin, o 'Function', usado de forma abreviada como 'fun', logo em seguida da tag fun, vem o comando main, e logo após o main, vem dois parênteses, um abrindo e outro fechando, lembrando que a partir da versão 1.3, não precisa colocar algum comando dentro desses parênteses, logo após os parênteses, você irá abrir uma chave, aonde será inserido os comandos, como no exemplo abaixo.
 
-fun main () {} 
+fun main () { } 
+
+Essa é a base da estrutura do código, com ela poderemos fazer muitos comandos diferentes entre si, cada um com sua função.
+
+###
