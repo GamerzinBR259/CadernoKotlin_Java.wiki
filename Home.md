@@ -19,4 +19,6 @@ Essa é a base da estrutura do código, com ela poderemos fazer muitos comandos 
 
 ### Terceiro Passo - Utilizando os comandos em Kotlin
 
-Já vimos até então sobre onde podemos ter acesso a essa linguagem de programação, e como é a estrutura base do código, mas e os comandos? Veremos isso agora. O Kotlin possui diversos comandos, mas veremos os mais simples de se utilizar, como por exemplo o
+Já vimos até então sobre onde podemos ter acesso a essa linguagem de programação, e como é a estrutura base do código, mas e os comandos? Veremos isso agora. O Kotlin possui diversos comandos, mas veremos os mais simples de se utilizar, como por exemplo o println e o print.
+
+O println e o print servem como uma linha normal aonde se digita o que você quer que exiba em sua tela, mas, qual é a diferença entre os dois códigos? Simples, o println serve para quebrar a linha após ela ter se concluído, ou seja, o próximo comando de exibição será na linha abaixo, já o print, após ser concluído, o próximo comando de exibição aparecerá na mesma linha. Como você ja sabe as
