@@ -21,8 +21,15 @@ Essa é a base da estrutura do código, com ela poderemos fazer muitos comandos 
 
 Já vimos até então sobre onde podemos ter acesso a essa linguagem de programação, e como é a estrutura base do código, mas e os comandos? Veremos isso agora. O Kotlin possui diversos comandos, mas veremos os mais simples de se utilizar, como por exemplo o println e o print.
 
-* println
-* print
+* println()
+* print()
 
-O println e o print servem como uma linha normal aonde se digita o que você quer que exiba em sua tela, mas, qual é a diferença entre os dois códigos? Simples, o println serve para quebrar a linha após ela ter se concluído, ou seja, o próximo comando de exibição será na linha abaixo, já o print, após ser concluído, o próximo comando de exibição aparecerá na mesma linha. Como você ja sabe a diferença entre os dois,agora vamos ver suas funções.
+O println e o print servem como uma linha normal aonde se digita o que você quer que exiba em sua tela, mas, qual é a diferença entre os dois códigos? Simples, o println serve para quebrar a linha após ela ter se concluído, ou seja, o próximo comando de exibição será na linha abaixo, já o print, após ser concluído, o próximo comando de exibição aparecerá na mesma linha. Como você já sabe a diferença entre os dois, agora vamos ver suas funções.
 
+O println e o print podem ser usadas de duas formas, uma que entre os seus parênteses tenha aspas ("") e outra que entre seus parênteses não as tenha (), a diferença é que quando tenha as aspas, qualquer coisa que você escrever dentro delas, seja exibido da mesma forma, já quando não tem as aspas, ela serve como uma calculadora por exemplo, aonde se você colocar uma conta por exemplo (2+4) apareça o resultado dessa soma. siga o exemplo:
+
+
+* fun main () {
+     println("6+4")
+} 
+exibirá 6+4
