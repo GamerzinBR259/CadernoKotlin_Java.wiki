@@ -9,9 +9,9 @@ Começamos entrando em algum site que possa utilizar Kotlin, como o Replit, que 
 
 ### Segundo Passo - Criando a estrutura em Kotlin
 
-Após criar o arquivo e ter entrado nele pelo site, ele já terá como base o principal comando Kotlin, o 'Function', usado de forma abreviada como 'fun', logo em seguida da tag fun, vem o comando main, e logo após o main, vem dois parênteses, um abrindo e outro fechando, lembrando que a partir da versão 1.3, não precisa colocar algum comando dentro desses parênteses, logo após os parênteses, você irá abrir uma chave, aonde será inserido os comandos, como no exemplo abaixo.
+Após criar o arquivo e ter entrado nele pelo site, ele já terá como base o principal comando Kotlin, o 'Function', usado de forma abreviada como 'fun', logo em seguida da tag fun, vem o comando main, e logo após o main, vem dois parênteses, um abrindo e outro fechando, lembrando que a partir da versão 1.3, não precisa colocar algum comando dentro desses parênteses, logo após os parênteses, você irá abrir uma chave, aonde será inserido os comandos, como no exemplo abaixo:
 
-fun main () { } 
+> fun main () { } 
 
 Essa é a base da estrutura do código, com ela poderemos fazer muitos comandos diferentes entre si, cada um com sua função.
 
@@ -19,4 +19,4 @@ Essa é a base da estrutura do código, com ela poderemos fazer muitos comandos 
 
 ### Terceiro Passo - Utilizando os comandos em Kotlin
 
-Já vimos até então sobre onde podemos ter acesso a essa linguagem de programação, e como é a estrutura base do código, mas e os comandos? Veremos isso agora
+Já vimos até então sobre onde podemos ter acesso a essa linguagem de programação, e como é a estrutura base do código, mas e os comandos? Veremos isso agora. O Kotlin possui diversos comandos, mas veremos os mais simples de se utilizar, como por exemplo o
