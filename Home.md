@@ -37,8 +37,10 @@ O println e o print podem ser usadas de duas formas, uma que entre os seus parê
 
 Exibirá 6+4
 
-> fun main {
+> fun main () {
+
    println(6+4)
+
 }
 
 exibirá 8
