@@ -57,5 +57,11 @@ var nome da variável = informação da variável
 
 }
 
+exemplo:
 
+`fun main ()` {
+
+var opa = Eai galera
+
+}
 
