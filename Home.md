@@ -7,4 +7,6 @@ Começamos entrando em algum site que possa utilizar Kotlin, como o Replit, que 
 
 ***
 
-### Segundo Passo - criando as tags em Kotlin
+### Segundo Passo - Criando as tags em Kotlin
+
+Após criar o arquivo e ter entrado nele pelo site, ele já terá como base o principal comando Kotlin, o 'Function'
