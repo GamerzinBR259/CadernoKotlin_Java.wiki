@@ -31,19 +31,19 @@ O println e o print servem como uma linha normal aonde se digita o que você que
 O println e o print podem ser usadas de duas formas, uma que entre os seus parênteses tenha aspas ("") e outra que entre seus parênteses não as tenha (), a diferença é que quando tenha as aspas, qualquer coisa que você escrever dentro delas, seja exibido da mesma forma, já quando não tem as aspas, ela serve como uma calculadora por exemplo, aonde se você colocar uma conta por exemplo (2+4) apareça o resultado dessa soma. siga o exemplo:
 
 
->  fun main () {
+`fun main () {
 
      println("6+4")
 
-} 
+} `
 
 Exibirá 6+4
 
-> fun main () {
+`fun main () {
 
    println(6+4)
 
-}
+}`
 
 exibirá 10
 
@@ -51,11 +51,11 @@ exibirá 10
 
 var e val são dois tipos de variavéis para guardar informações sobre algo, sendo var para mensagens e val para valores, a seguir teremos o exemplo.
 
-`fun main () {`
+`fun main () {
 
 var nome da variável = informação da variável
 
-}
+}`
 
 
 
