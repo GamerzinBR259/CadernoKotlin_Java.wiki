@@ -46,3 +46,16 @@ Exibirá 6+4
 }
 
 exibirá 10
+
+**var e val**
+
+var e val são dois tipos de variavéis para guardar informações sobre algo, sendo var para mensagens e val para valores, a seguir teremos o exemplo.
+
+`fun main () {`
+
+var nome da variável = informação da variável
+
+}
+
+
+
