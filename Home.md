@@ -1,5 +1,5 @@
 # Caderno Kotlin
 ## Como criar um "Olá Mundo!" utilizando Kotlin
-### fgbvtnjhfghjm ghjmf
-drtghjnghsnmr
+### Primeiro passo
+Começamos entrando em algum site que possa utilizar Koltin, como o Replit, que utilizaremos hoje como
 ### jytnufukyttitfri
