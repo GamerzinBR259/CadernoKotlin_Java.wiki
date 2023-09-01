@@ -43,4 +43,4 @@ Exibirá 6+4
 
 }
 
-exibirá 8
+exibirá 10
