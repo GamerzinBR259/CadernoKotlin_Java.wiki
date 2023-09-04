@@ -29,28 +29,24 @@ public class Main {
 
 Já vimos até então sobre onde podemos ter acesso a essa linguagem de programação, e como é a estrutura base do código, mas e os comandos? Veremos isso agora. O JAVA possui diversos comandos, mas veremos os mais simples de se utilizar, como por exemplo println.
 
-* println()
+* System.out.println()
 
 O println serve como uma linha normal aonde se digita o que você quer que exiba em sua tela, agora vamos ver suas funções.
 
 O println pode ser usada de duas formas, uma que entre os seus parênteses tenha aspas ("") e outra que entre seus parênteses não as tenha (), a diferença é que quando tenha as aspas, qualquer coisa que você escrever dentro delas, seja exibido da mesma forma, já quando não tem as aspas, você pode puxar uma String, como no exemplo abaixo:
 
 
-`fun main ()` {
+public class Main {
 
-     println("6+4")
+  public static void main(String[] args) {
 
-}
+    System.out.println("Olá Mundo!"); 
 
-Exibirá 6+4
-
-`fun main ()` {
-
-   println(6+4)
+  }
 
 }
 
-exibirá 10
+Exibirá "Olá Mundo!"
 
 **String**
 
