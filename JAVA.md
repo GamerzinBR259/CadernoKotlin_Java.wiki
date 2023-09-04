@@ -10,11 +10,11 @@ Começamos entrando em algum site que possa utilizar o JAVA, em nosso caso, util
 
 Após revisar tudo e entrar no app instalado, ele já terá como base o principal comando JAVA, o 'public-class', logo em seguida dessa base, vem o comando Main, e logo após o Main, vem uma chave, logo após ela, vem o seguinte comando  `public static void main(String[] args)`,daí em seguida abre-se mais uma chave, aonde será inserido os comandos, e por fim, o comando fechará com duas chaves, como no exemplo abaixo:
 
->public class Main {
+public class Main {
 
   public static void main(String[] args) {
 
-    System.out.println(ola); //imprimir a variavel na tela
+    System.out.println("Olá Mundo!"); 
 
   }
 
