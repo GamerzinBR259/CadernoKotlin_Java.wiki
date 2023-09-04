@@ -15,6 +15,8 @@ Após criar o arquivo e ter entrado nele pelo site, ele já terá como base o pr
 
 Essa é a base da estrutura do código, com ela poderemos fazer muitos comandos diferentes entre si, cada um com sua função.
 
+`Dica Extra :` Para comentar nos comandos Kotlin, se usa //comentário que queira fazer
+
 ***
 
 ### Terceiro Passo - Utilizando os comandos em Kotlin
