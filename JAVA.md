@@ -1,14 +1,14 @@
-## Como criar um "Olá Mundo!" utilizando JAVA
+## Como criar um "Olá Mundo!" utilizando Java
 
 ### Primeiro Passo - Como começar?
 
-Começamos entrando em algum site que possa utilizar o JAVA, em nosso caso, utilizaremos o dr. JAVA em nosso tutorial. Logo após termos instalado em nossa máquina, iremos até a barra de pesquisa e pesquisar "Windows PowerShell" e clicar na primeira opção que aparecer, logo após isso, veremos se a máquina tem tudo o que precisa para entrar em funcionamento. Depois de revisarmos com o comando `javac -version`, podemos começar a utilizá-lo.
+Começamos entrando em algum site que possa utilizar o Java, em nosso caso, utilizaremos o dr. Java em nosso tutorial. Logo após termos instalado em nossa máquina, iremos até a barra de pesquisa e pesquisar "Windows PowerShell" e clicar na primeira opção que aparecer, logo após isso, veremos se a máquina tem tudo o que precisa para entrar em funcionamento. Depois de revisarmos com o comando `javac -version`, podemos começar a utilizá-lo.
 
 ***
 
-### Segundo Passo - Criando a estrutura em JAVA
+### Segundo Passo - Criando a estrutura em Java
 
-Após revisar tudo e entrar no app instalado, ele já terá como base o principal comando JAVA, o 'public-class', logo em seguida dessa base, vem o comando Main, e logo após o Main, vem uma chave, logo após ela, vem o seguinte comando  `public static void main(String[] args)`,daí em seguida abre-se mais uma chave, aonde será inserido os comandos, e por fim, o comando fechará com duas chaves, como no exemplo abaixo:
+Após revisar tudo e entrar no app instalado, ele já terá como base o principal comando Java, o 'public-class', logo em seguida dessa base, vem o comando Main, e logo após o Main, vem uma chave, logo após ela, vem o seguinte comando  `public static void main(String[] args)`,daí em seguida abre-se mais uma chave, aonde será inserido os comandos, e por fim, o comando fechará com duas chaves, como no exemplo abaixo:
 
 public class Main {
 
@@ -20,10 +20,11 @@ public class Main {
 
 }
 
+`Dica Extra :` Para comentar nos comandos Java, se usa //comentário que queira fazer
 
 ***
 
-### Terceiro Passo - Utilizando os comandos em JAVA
+### Terceiro Passo - Utilizando os comandos em Java
 
  **println**
 
