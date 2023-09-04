@@ -52,16 +52,24 @@ Exibirá "Olá Mundo!"
 
 String é um tipo de variável para guardar informações sobre algo, entre outras coisas, a seguir teremos o exemplo.
 
-`fun main ()` {
+public class Main {
 
-var nome da variável = informação da variável
+  public static void main(String[] args) {
+
+String nome da variável = informação da variável
+
+}
 
 }
 
 exemplo:
 
-`fun main ()` {
+public class Main {
 
-var opa = Eai galera
+  public static void main(String[] args) {
+
+String ola = "Olá Mundo";
+
+}
 
 }
