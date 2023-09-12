@@ -110,3 +110,5 @@ _Aqui vamos deixar que o numero para soma seja mudado `var numero2 = readLine()?
   //println("A soma do n1 + n2 é: " + resultado);
 
 }
+
+https://replit.com/@GamerzinBR259/Kotlin3#main.kt
