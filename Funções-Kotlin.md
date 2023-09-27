@@ -1,5 +1,6 @@
 ### //Criação da minha função olamundo()
 
+> Esta é uma função que não aceita nenhum parâmetro e imprime "olá Mundo" quando chamada.
 
 
 `>fun olaMundo(){`
@@ -12,6 +13,7 @@
 
 ### //Função passando parâmetros
 
+> Esta função aceita um parâmetro "nome" do tipo String e imprime uma saudação com o nome fornecido.
 
 
 `fun bemV(nome: String) {`
@@ -121,3 +123,5 @@
  ` var dividoresultado=Divide(100.0,2.0)`
 
 `}`
+
+Link Funcional: https://replit.com/@GamerzinBR259/Funcoes#main.kt
