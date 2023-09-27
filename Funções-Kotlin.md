@@ -25,6 +25,8 @@
 ***
 ### //Função com vários parâmetros
 
+> Esta função aceita dois parâmetros, nome do tipo String e idade do tipo Int, e imprime uma mensagem contendo o nome e a idade
+
 `fun idade(nome: String, idade: Int){`
 
   `println(nome + " tem " + idade + `
